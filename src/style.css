@@ -2,7 +2,7 @@
 body {
   margin: 0; font-family: system-ui, sans-serif; color: #1d2b2a;
   background:
-    linear-gradient(rgba(244,247,246,.75), rgba(244,247,246,.8)),
+    linear-gradient(rgba(15,60,65,.35), rgba(15,60,65,.45)),
     url('./sea.jpg') center / cover fixed no-repeat;
 }
 header { background: #0f766e; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
