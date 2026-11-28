@@ -1,5 +1,10 @@
 * { box-sizing: border-box; }
-body { margin: 0; font-family: system-ui, sans-serif; background: #f4f7f6; color: #1d2b2a; }
+body {
+  margin: 0; font-family: system-ui, sans-serif; color: #1d2b2a;
+  background:
+    linear-gradient(rgba(244,247,246,.85), rgba(244,247,246,.9)),
+    url('./sea.jpg') center / cover fixed no-repeat;
+}
 header { background: #0f766e; color: #fff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
 header h1 { margin: 0; font-size: 1.3rem; }
 header a, header button { color: #fff; margin-left: 10px; }
